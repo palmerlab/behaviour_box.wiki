@@ -1,6 +1,6 @@
-[Home](../Home)
+[Home](../wiki/Home)
 
-[Hardware](../Hardware)
+[Hardware](../wiki/Hardware)
 
-[Installation](../Installation-Instructions)
+[Installation](../wiki/Installation-Instructions)
 
