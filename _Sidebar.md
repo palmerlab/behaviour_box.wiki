@@ -4,3 +4,4 @@
 
 [Installation](../wiki/Installation-Instructions)
 
+[Usage](../wiki/Usage)

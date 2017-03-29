@@ -3,11 +3,11 @@ The basic hardware requirements
 Full parts list:
 ----------------
 
-| QTY       | item       |
-| ---------:| ---------- |
-| 1 &times; | Arduino Uno|
-|  Wires |
-| **Amplifier** |
+| QTY       | item        |
+| ---------:| :---------- |
+| 1 &times; | Arduino Uno |
+|  |  Wires |
+|  | **Amplifier** |
 | 1 &times; | [LM358N Op Amp](http://www.ti.com/product/LM358-N)|
 | 2 &times; | 1 K&ohm; resistors |
 | 1 &times; | 220 K&ohm; resistor |
@@ -15,16 +15,16 @@ Full parts list:
 | 1 &times; | 240 &micro;F capacitor |
 | 1 &times; | 10 &ohm; - 2 M&ohm; [trimpot (Bourns 3386)](https://www.digikey.com/catalog/en/partgroup/trimpot-3386-sealed-series/5834)  |
 | 1 &times; | 1N4001 diode |
-| **Sensor** |  |
+|             | **Sensor** |
 | 1 &times; | [0.6 mm Range Piezo Bender Actuator](http://www.piezodriveonline.com/0-6mm-range-piezo-bender-actuator-ba3502/) |
 | 1 &times; | blunted 24 G needle |
-| **Water Delivery** |
+|            | **Water Delivery** |
 | 1 &times; | [24 V DC Solenoid pinch valve PS-1615NC](http://www.takasago-fluidics.com/p/valve/s/pinch/PS/) |
 | 1 &times; | TTL gated 24 V DC power supply |
-| **Speaker** |
-| **Air Puffer** |
-| **Stimulus** |
-| **BNC headers** |
+|               | **Speaker** |
+| | **Air Puffer** |
+| | **Stimulus** |
+| | BNC headers |
 
 
 Wiring the Arduino
