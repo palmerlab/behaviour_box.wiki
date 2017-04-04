@@ -30,7 +30,7 @@ Full parts list:
 Wiring of the Amplifier
 -----------------------
 
-![Amplifier wiring](..\..\documentation\PCB_Amplifier.svg)
+[Amplifier wiring](..\..\documentation\PCB_Amplifier.svg)
 
 Wiring the Arduino
 -------------------
