@@ -27,6 +27,11 @@ Full parts list:
 | | BNC headers |
 
 
+Wiring of the Amplifier
+-----------------------
+
+![Amplifier wiring](..\..\documentation\PCB_Amplifier.svg)
+
 Wiring the Arduino
 -------------------
 
