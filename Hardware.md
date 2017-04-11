@@ -3,6 +3,8 @@ The basic hardware requirements
 Full parts list:
 ----------------
 
+*I have included links to the manufacturer websites for all non-standard parts*
+
 | QTY       | item        |
 | ---------:| :---------- |
 | 1 &times; | Arduino Uno |
